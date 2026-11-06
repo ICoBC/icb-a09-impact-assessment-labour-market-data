@@ -1,0 +1,33 @@
+{
+  "course_id": "ICB-A09",
+  "repository": "icb-a09-impact-assessment-labour-market-data",
+  "repository_url": "https://github.com/ICoBC/icb-a09-impact-assessment-labour-market-data",
+  "title": "Impact Assessment with Labour-Market Data",
+  "subtitle": "Showing what a credential is worth in the labour market.",
+  "version": "1.0.0",
+  "series": "Advanced",
+  "skill": "Impact and evidence of value",
+  "level": "4",
+  "level_name": "Assure",
+  "stage": "A",
+  "stage_name": "Ability",
+  "alignment_code": "ICSF-IMPT-L4-A",
+  "badge_name": "Impact Assessment with Labour-Market Data (Ability, L4)",
+  "hours": "10",
+  "language": "en-GB",
+  "licence": "CC BY 4.0",
+  "licensor": "International Council on Badges and Credentials e.V.",
+  "web": "https://academy.icobc.net/courses/icb-a09/",
+  "parts": [
+    "About this course",
+    "Data sources",
+    "Methods",
+    "Interpreting labour-market data",
+    "Reporting",
+    "Ethics",
+    "Assessment and badge",
+    "Sources and further reading"
+  ],
+  "final_questions": 10,
+  "practice_questions": 20
+}
