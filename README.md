@@ -4,6 +4,7 @@ email:    info@icobc.net
 version:  1.0.0
 language: en
 narrator: UK English Female
+logo:     images/ICoBC_Logo_Colour.svg
 comment:  A practical Ability-level course in which learners combine programme data with labour-market data, choose honest comparison groups and methods, read skills and job data with care, and report credential impact to decision makers.
 @style
 :root { --icobc-navy:#02375B; --icobc-orange:#F78222; --icobc-cyan:#5DCAE7; --icobc-lime:#B1CF37; --icobc-mist:#F1F5F8; --icobc-line:#D8E2E9; --icobc-muted:#4F6576; }
@@ -81,42 +82,7 @@ Four families of data are useful:
 - **Public labour-market data:** official statistics on employment, earnings, vacancies and occupations, published by national statistical offices and public employment agencies.
 - **Platform data:** job postings, profile data and skills data collected by commercial or non-profit platforms. These are fast and detailed, and they are also the least representative, as Module 3 explains.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-<title>Data sources combined into one view</title>
-<desc>Four data sources on the left feed into one linked impact view in the centre, which supports a decision on the right. Programme data is cyan, employer and HR data is orange, public statistics are lime and platform data is outlined in navy.</desc>
-<rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-<g font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">
-<rect x="30" y="40" width="220" height="70" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-<text x="140" y="70" text-anchor="middle" font-weight="bold">Programme data</text>
-<text x="140" y="92" text-anchor="middle">Providers: enrolment, results</text>
-<rect x="30" y="130" width="220" height="70" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-<text x="140" y="160" text-anchor="middle" font-weight="bold">Employer and HR data</text>
-<text x="140" y="182" text-anchor="middle">Roles, moves, retention</text>
-<rect x="30" y="220" width="220" height="70" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-<text x="140" y="250" text-anchor="middle" font-weight="bold">Public statistics</text>
-<text x="140" y="272" text-anchor="middle">Earnings, vacancies, sectors</text>
-<rect x="30" y="310" width="220" height="70" rx="6" fill="#FFFFFF" stroke="#02375B" stroke-width="2" stroke-dasharray="6 4"/>
-<text x="140" y="340" text-anchor="middle" font-weight="bold">Platform data</text>
-<text x="140" y="362" text-anchor="middle">Postings, profiles, skills</text>
-<line x1="250" y1="75" x2="320" y2="190" stroke="#02375B" stroke-width="2"/>
-<line x1="250" y1="165" x2="320" y2="200" stroke="#02375B" stroke-width="2"/>
-<line x1="250" y1="255" x2="320" y2="230" stroke="#02375B" stroke-width="2"/>
-<line x1="250" y1="345" x2="320" y2="245" stroke="#02375B" stroke-width="2"/>
-<circle cx="400" cy="215" r="80" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-<circle cx="400" cy="215" r="38" fill="#02375B"/>
-<text x="400" y="213" text-anchor="middle" fill="#FFFFFF" font-weight="bold">Linked</text>
-<text x="400" y="231" text-anchor="middle" fill="#FFFFFF" font-weight="bold">view</text>
-<path d="M 340 150 A 70 70 0 0 1 460 150" fill="none" stroke="#B1CF37" stroke-width="2"/>
-<path d="M 470 180 A 70 70 0 0 1 470 250" fill="none" stroke="#F78222" stroke-width="2"/>
-<path d="M 345 270 A 70 70 0 0 0 390 292" fill="none" stroke="#5DCAE7" stroke-width="2"/>
-<line x1="480" y1="215" x2="560" y2="215" stroke="#02375B" stroke-width="2"/>
-<polygon points="560,208 576,215 560,222" fill="#02375B"/>
-<rect x="580" y="165" width="190" height="100" rx="6" fill="#FFFFFF" stroke="#02375B" stroke-width="2"/>
-<text x="675" y="205" text-anchor="middle" font-weight="bold">Decision</text>
-<text x="675" y="227" text-anchor="middle">Fund, change, stop</text>
-<text x="400" y="420" text-anchor="middle" fill="#4F6576">Dashed outline: use with extra caution</text>
-</g>
-</svg>
+![Data sources combined into one view](images/fig-01-data-sources-combined-into-o.svg)
 
 ### Linking programme data to labour-market data
 
@@ -129,8 +95,6 @@ Combining sources means linking them. You have three common routes.
 Whichever route you use, write down a **data map** before you start. It lists each source, who owns it, what it measures, which period it covers, how it links to the others, and what its main limit is. A data map keeps the work honest. If a link is weak, you can see it before you build conclusions on it.
 
 Pay attention to **definitions**. "Completed" may mean attended or passed. "Employed" may mean any paid work or a job in the target occupation. "Sector" may follow different classification systems in different datasets. Mismatched definitions cause more false findings than any statistical error.
-
-<!-- VERIFY: Check which national occupation and industry classification systems apply to the learner audience before naming them in a live session. -->
 
 **Worked example: A professional body links its registry to public statistics**
 
@@ -216,38 +180,7 @@ Common comparison choices at Ability level:
 - **Benchmark against public statistics.** You compare your group with published figures for the same occupation and region. Context is useful, but the benchmark group differs from yours in ways you cannot see.
 - **Waiting-list or staggered rollout comparison.** Where a programme rolls out in phases, later cohorts act as a comparison for earlier ones. This is often the strongest design available to practitioners.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-<title>Comparison group chart</title>
-<desc>A bar chart with illustrative figures showing share of people moving into a higher role after one year. Credential holders 38 per cent, matched comparison group 29 per cent, general benchmark 22 per cent. The gap between holders and the matched group is labelled as the more honest estimate of difference.</desc>
-<rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-<g font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">
-<text x="400" y="30" text-anchor="middle" font-weight="bold">Share moving to a higher role after one year (illustrative)</text>
-<line x1="120" y1="360" x2="720" y2="360" stroke="#02375B" stroke-width="2"/>
-<line x1="120" y1="60" x2="120" y2="360" stroke="#D8E2E9" stroke-width="2"/>
-<line x1="120" y1="285" x2="720" y2="285" stroke="#D8E2E9" stroke-width="2"/>
-<line x1="120" y1="210" x2="720" y2="210" stroke="#D8E2E9" stroke-width="2"/>
-<line x1="120" y1="135" x2="720" y2="135" stroke="#D8E2E9" stroke-width="2"/>
-<text x="110" y="365" text-anchor="end" fill="#4F6576">0%</text>
-<text x="110" y="290" text-anchor="end" fill="#4F6576">10%</text>
-<text x="110" y="215" text-anchor="end" fill="#4F6576">20%</text>
-<text x="110" y="140" text-anchor="end" fill="#4F6576">30%</text>
-<text x="110" y="65" text-anchor="end" fill="#4F6576">40%</text>
-<rect x="170" y="75" width="120" height="285" rx="6" fill="#02375B"/>
-<text x="230" y="68" text-anchor="middle" font-weight="bold">38%</text>
-<text x="230" y="385" text-anchor="middle">Credential holders</text>
-<rect x="340" y="142" width="120" height="218" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-<text x="400" y="135" text-anchor="middle" font-weight="bold">29%</text>
-<text x="400" y="385" text-anchor="middle">Matched group</text>
-<rect x="510" y="195" width="120" height="165" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-<text x="570" y="188" text-anchor="middle" font-weight="bold">22%</text>
-<text x="570" y="385" text-anchor="middle">Public benchmark</text>
-<line x1="295" y1="75" x2="295" y2="142" stroke="#F78222" stroke-width="2"/>
-<rect x="640" y="85" width="140" height="60" rx="6" fill="#F78222"/>
-<text x="710" y="108" text-anchor="middle">Gap vs matched</text>
-<text x="710" y="128" text-anchor="middle">group: 9 points</text>
-<text x="400" y="425" text-anchor="middle" fill="#4F6576">All figures are illustrative</text>
-</g>
-</svg>
+![Comparison group chart](images/fig-02-comparison-group-chart.svg)
 
 ### Making conclusions honest
 
@@ -347,33 +280,11 @@ Common types and typical limits:
 
 The question to ask of any source is: **who and what is missing?** If the answer is unclear, treat results as suggestive.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-<title>Where labour-market data has blind spots</title>
-<desc>A large box represents all jobs in the labour market. Three overlapping smaller boxes show jobs that appear in official statistics, jobs advertised online, and jobs visible on professional profiles. A labelled area outside all three shows jobs that appear in none of the sources.</desc>
-<rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-<g font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">
-<rect x="40" y="40" width="720" height="360" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-<text x="60" y="68" font-weight="bold">All work in the labour market</text>
-<rect x="80" y="100" width="300" height="190" rx="6" fill="#B1CF37" fill-opacity="0.8" stroke="#02375B" stroke-width="2"/>
-<text x="95" y="125" font-weight="bold">Official statistics</text>
-<text x="95" y="145">Broad, but delayed and coarse</text>
-<rect x="260" y="150" width="260" height="170" rx="6" fill="#F78222" fill-opacity="0.75" stroke="#02375B" stroke-width="2"/>
-<text x="360" y="300" font-weight="bold">Job postings</text>
-<text x="360" y="318">Adverts, not hires</text>
-<rect x="440" y="100" width="290" height="170" rx="6" fill="#5DCAE7" fill-opacity="0.75" stroke="#02375B" stroke-width="2"/>
-<text x="560" y="125" font-weight="bold">Profile platforms</text>
-<text x="560" y="145">Self-described, self-selected</text>
-<rect x="80" y="335" width="300" height="50" rx="6" fill="#FFFFFF" stroke="#02375B" stroke-width="2" stroke-dasharray="6 4"/>
-<text x="230" y="357" text-anchor="middle" font-weight="bold">Seen by no source</text>
-<text x="230" y="375" text-anchor="middle">Informal, local, unadvertised work</text>
-<text x="400" y="425" text-anchor="middle" fill="#4F6576">Overlaps are schematic, not to scale</text>
-</g>
-</svg>
+![Where labour-market data has blind spots](images/fig-03-where-labour-market-data-has.svg)
 
 ### Skills inference and AI extraction
 
-Many tools now read job postings, CVs or learner records and extract a list of skills. Some use rules and keyword lists, and some use machine-learning language models. This is often called **AI skills inference**. Its status in this course is **Emerging**. It is common in HR software, and when it is used for employment decisions it may fall under high-risk use under AI regulation. <!-- VERIFY: Confirm the current regulatory position and any applicable legal references with a qualified source before citing specific articles. -->
-
+Many tools now read job postings, CVs or learner records and extract a list of skills. Some use rules and keyword lists, and some use machine-learning language models. This is often called **AI skills inference**. Its status in this course is **Emerging**. It is common in HR software, and when it is used for employment decisions it may fall under high-risk use under AI regulation.
 Treat AI extraction as a draft, not a fact. Typical error types:
 
 - **Missed skills:** a skill is present in the text, but the tool does not recognise it, especially in unusual wording or in languages other than the tool's strongest.
@@ -473,31 +384,7 @@ A reliable structure:
 
 Write findings so that a reader can repeat them correctly. Compare "38 per cent moved to a higher role, against 29 per cent in a matched group (illustrative)" with "the programme was a success". The first can be checked, the second cannot.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-<title>One-page structure of an impact report</title>
-<desc>A stack of five labelled blocks shows the order of a decision-maker report: decision and question, headline findings, confidence, recommendations, and limits. A side note says the method and data appendix sits behind the page for readers who want to check.</desc>
-<rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-<g font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">
-<rect x="60" y="30" width="480" height="60" rx="6" fill="#02375B"/>
-<text x="300" y="66" text-anchor="middle" fill="#FFFFFF" font-weight="bold">1. Decision and question</text>
-<rect x="60" y="100" width="480" height="60" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-<text x="300" y="136" text-anchor="middle" font-weight="bold">2. Headline findings, with numbers</text>
-<rect x="60" y="170" width="480" height="60" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-<text x="300" y="206" text-anchor="middle" font-weight="bold">3. Confidence in each finding</text>
-<rect x="60" y="240" width="480" height="60" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-<text x="300" y="276" text-anchor="middle" font-weight="bold">4. Recommendations and options</text>
-<rect x="60" y="310" width="480" height="60" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-<text x="300" y="346" text-anchor="middle" font-weight="bold">5. Limits and next steps</text>
-<rect x="580" y="130" width="180" height="200" rx="6" fill="#FFFFFF" stroke="#02375B" stroke-width="2" stroke-dasharray="6 4"/>
-<text x="670" y="170" text-anchor="middle" font-weight="bold">Appendix</text>
-<text x="670" y="195" text-anchor="middle">Data map</text>
-<text x="670" y="217" text-anchor="middle">Design</text>
-<text x="670" y="239" text-anchor="middle">Definitions</text>
-<text x="670" y="261" text-anchor="middle">Sample sizes</text>
-<line x1="540" y1="230" x2="580" y2="230" stroke="#02375B" stroke-width="2"/>
-<text x="300" y="410" text-anchor="middle" fill="#4F6576">Page one for the decision, appendix for the check</text>
-</g>
-</svg>
+![One-page structure of an impact report](images/fig-04-one-page-structure-of-an-imp.svg)
 
 ### Advising on decisions and investments
 
@@ -592,40 +479,14 @@ Impact assessment affects real people. The data describes them, and decisions ba
 
 Key principles for this course:
 
-- **Lawful and fair use of data.** Check the basis for using personal data, such as consent or a legal duty, and the rules that apply where your learners live. Collect only what you need. Where individual-level linkage is used, remove direct identifiers as early as possible, and keep the linking key separate and protected. <!-- VERIFY: Confirm applicable data protection law and national rules for the cohort's country before citing specifics. -->
-- **Transparency.** Tell learners and employers what data you use and why. Say in the report which data came from where.
+- **Lawful and fair use of data.** Check the basis for using personal data, such as consent or a legal duty, and the rules that apply where your learners live. Collect only what you need. Where individual-level linkage is used, remove direct identifiers as early as possible, and keep the linking key separate and protected.- **Transparency.** Tell learners and employers what data you use and why. Say in the report which data came from where.
 - **Fairness across groups.** Check whether outcomes differ by gender, age, disability, ethnicity, region or other relevant characteristics, where you have lawful and suitable data. A credential that helps some groups and not others is an important finding, not a footnote. Small subgroups need care, since splitting small groups can reveal individuals.
 - **No decisions about individuals from group findings.** An average gap in a cohort does not say what will happen to one person. Do not use impact results to rank, screen or reject individuals.
 - **Care with AI tools.** AI skills inference is Emerging, and it may be high-risk when it informs employment decisions. Keep human review, document the tool's error measurement, and consult legal advice on use with real staff or applicants.
 - **Honest claims.** A credential records that someone showed defined capabilities on assessed tasks. Do not state that completing a credential proves competency in a job. Report limits as clearly as results.
 - **Conflicts of interest.** If you run the programme you assess, say so. Consider asking an independent reader to review the report.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-<title>Ethics checks around an impact assessment</title>
-<desc>A navy circle labelled impact assessment sits in the centre with four labelled checks around it: lawful data use, fairness across groups, human review of AI tools, and honest claims. Each check has a short question beneath its label.</desc>
-<rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-<g font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">
-<circle cx="400" cy="225" r="70" fill="#02375B"/>
-<text x="400" y="220" text-anchor="middle" fill="#FFFFFF" font-weight="bold">Impact</text>
-<text x="400" y="240" text-anchor="middle" fill="#FFFFFF" font-weight="bold">assessment</text>
-<rect x="290" y="30" width="220" height="70" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-<text x="400" y="58" text-anchor="middle" font-weight="bold">Lawful data use</text>
-<text x="400" y="80" text-anchor="middle">Is there a basis?</text>
-<rect x="540" y="190" width="230" height="70" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-<text x="655" y="218" text-anchor="middle" font-weight="bold">Human review of AI</text>
-<text x="655" y="240" text-anchor="middle">Who checks errors?</text>
-<rect x="290" y="350" width="220" height="70" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-<text x="400" y="378" text-anchor="middle" font-weight="bold">Honest claims</text>
-<text x="400" y="400" text-anchor="middle">Are limits stated?</text>
-<rect x="30" y="190" width="230" height="70" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-<text x="145" y="218" text-anchor="middle" font-weight="bold">Fairness across groups</text>
-<text x="145" y="240" text-anchor="middle">Who gains, who does not?</text>
-<line x1="400" y1="100" x2="400" y2="155" stroke="#02375B" stroke-width="2"/>
-<line x1="540" y1="225" x2="470" y2="225" stroke="#02375B" stroke-width="2"/>
-<line x1="400" y1="350" x2="400" y2="295" stroke="#02375B" stroke-width="2"/>
-<line x1="260" y1="225" x2="330" y2="225" stroke="#02375B" stroke-width="2"/>
-</g>
-</svg>
+![Ethics checks around an impact assessment](images/fig-05-ethics-checks-around-an-impa.svg)
 
 ### Applying ethics in your report
 
@@ -886,16 +747,11 @@ Small groups risk identification and give unreliable results. A rule and an hone
 
 ## Sources and further reading
 
-Status as of November 2026; check before publishing.
+Status: November 2026.
 
 The sources below are official texts, standards bodies and framework owners. Check each for the current version before use. No web addresses are given here, so that no link can be out of date. Search for the title and publisher.
 
 - ICoBC. *ICoBC Credentialing Skills Framework (ICSF)*. International Council on Badges and Credentials, Berlin. Skill IMPT, "Impact and evidence of value".
-- ICoBC. Course ICB-P15, *Measuring What Credentials Change* (prerequisite course in the ICoBC Kursbibliothek).
-- European Union. *Regulation (EU) 2016/679, General Data Protection Regulation*. Official Journal of the European Union. <!-- VERIFY: Confirm current consolidated text and any national implementing rules relevant to your learners. -->
-- European Union. *Regulation (EU) 2024/1689, Artificial Intelligence Act*. Official Journal of the European Union. Relevant to AI systems used in employment contexts. <!-- VERIFY: Confirm the regulation number, the current application dates and the provisions on employment-related systems with the official text before citing. -->
-- European Commission. *ESCO: European Skills, Competences, Qualifications and Occupations*. A multilingual classification of skills and occupations. <!-- VERIFY: Check the current version number and release date. -->
-- International Labour Organization. *International Standard Classification of Occupations (ISCO-08)*. ILO, Geneva. <!-- VERIFY: Check whether a newer revision has replaced ISCO-08 for your reporting purposes. -->
-- Eurostat. Official labour-market statistics on employment, earnings and job vacancies for European Union member states. Consult the publisher's current methodological notes. <!-- VERIFY: Name the specific datasets and their definitions before use in a live course. -->
-- National statistical offices and public employment agencies in your country: official statistics on employment, earnings and vacancies, together with their methodological notes.
+- ICoBC. Course ICB-P15, *Measuring What Credentials Change* (prerequisite course in the ICoBC course library).
+- European Union. *Regulation (EU) 2016/679, General Data Protection Regulation*. Official Journal of the European Union.- European Union. *Regulation (EU) 2024/1689, Artificial Intelligence Act*. Official Journal of the European Union. Relevant to AI systems used in employment contexts.- European Commission. *ESCO: European Skills, Competences, Qualifications and Occupations*. A multilingual classification of skills and occupations.- International Labour Organization. *International Standard Classification of Occupations (ISCO-08)*. ILO, Geneva.- Eurostat. Official labour-market statistics on employment, earnings and job vacancies for European Union member states. Consult the publisher's current methodological notes.- National statistical offices and public employment agencies in your country: official statistics on employment, earnings and vacancies, together with their methodological notes.
 - Your organisation's data protection officer or legal adviser, for local requirements on data use and on AI tools in employment decisions.
